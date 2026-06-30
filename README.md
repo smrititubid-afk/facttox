@@ -8,6 +8,19 @@ The system is built with a focus on cross-domain generalization, model reliabili
 
 ---
 
+## Live Demo
+
+The deployed application is available here:
+
+https://huggingface.co/spaces/smrititubid/facttox-misinformation-toxicity-detector
+
+The application allows users to input text and obtain:
+- Fake news prediction (Real / Fake)
+- Toxicity classification scores
+- Combined output from the FactTox pipeline
+
+---
+
 ## Problem Statement
 
 The rapid spread of misinformation and toxic content on digital platforms creates challenges for content moderation systems. Most existing solutions:
