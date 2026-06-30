@@ -1,0 +1,10 @@
+{
+    "total_samples": 24783,
+    "correct_predictions": 19286,
+    "wrong_predictions": 5497,
+    "wrong_prediction_rate": 0.2218,
+    "false_positives_actual_clean_predicted_toxic": 600,
+    "false_negatives_actual_toxic_predicted_clean": 4897,
+    "main_finding": "The Jigsaw-trained toxicity model generalizes reasonably well to Davidson, but misses many Twitter-style offensive tweets.",
+    "reason": "Davidson contains slang, abbreviations, informal Twitter language, and labels that do not perfectly match Jigsaw multi-label toxicity classes."
+}

@@ -1,0 +1,23 @@
+{
+    "toxicity": {
+        "default_threshold": {
+            "threshold": 0.5,
+            "micro_f1": 0.688710868700642,
+            "macro_f1": 0.5677774605841113,
+            "hamming_loss": 0.028612460180688287
+        },
+        "tuned_threshold": {
+            "thresholds": {
+                "toxic": 0.7,
+                "severe_toxic": 0.7,
+                "obscene": 0.7,
+                "threat": 0.7,
+                "insult": 0.7,
+                "identity_hate": 0.7
+            },
+            "micro_f1": 0.7284830554061323,
+            "macro_f1": 0.6063314911075771,
+            "hamming_loss": 0.021087263042456526
+        }
+    }
+}

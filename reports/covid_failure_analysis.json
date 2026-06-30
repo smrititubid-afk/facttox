@@ -1,0 +1,10 @@
+{
+    "total_samples": 2140,
+    "correct_predictions": 1092,
+    "wrong_predictions": 1048,
+    "wrong_prediction_rate": 0.4897,
+    "false_positives_actual_real_predicted_fake": 737,
+    "false_negatives_actual_fake_predicted_real": 311,
+    "main_finding": "The ISOT-trained model does not generalize strongly to COVID social-media style fake-news data and over-predicts fake.",
+    "reason": "ISOT contains long news articles, while the COVID dataset contains short tweets and health-related claims."
+}

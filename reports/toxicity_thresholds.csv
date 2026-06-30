@@ -1,0 +1,7 @@
+label,best_threshold,best_f1
+toxic,0.7,0.7762
+severe_toxic,0.7,0.4704
+obscene,0.7,0.8023
+threat,0.7,0.4058
+insult,0.7,0.735
+identity_hate,0.7,0.4483

@@ -1,0 +1,10 @@
+{
+    "total_samples": 1002,
+    "correct_predictions": 520,
+    "wrong_predictions": 482,
+    "wrong_prediction_rate": 0.481,
+    "false_positives_actual_real_predicted_fake": 270,
+    "false_negatives_actual_fake_predicted_real": 212,
+    "main_finding": "The ISOT-trained model does not generalize strongly to LIAR short political claims and tends to over-predict fake.",
+    "reason": "ISOT contains long news articles, while LIAR contains short political fact-checking claims."
+}

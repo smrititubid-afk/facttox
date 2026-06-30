@@ -1,0 +1,10 @@
+{
+    "total_samples": 13240,
+    "correct_predictions": 9900,
+    "wrong_predictions": 3340,
+    "wrong_prediction_rate": 0.2523,
+    "false_positives_actual_clean_predicted_toxic": 595,
+    "false_negatives_actual_toxic_predicted_clean": 2745,
+    "main_finding": "The Jigsaw-trained toxicity model is conservative on OLID and misses many offensive tweets.",
+    "reason": "OLID contains Twitter-style offensive language, indirect insults, political context, and label definitions that differ from Jigsaw toxicity labels."
+}

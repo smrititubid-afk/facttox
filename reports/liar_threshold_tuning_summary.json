@@ -1,0 +1,11 @@
+{
+    "dataset": "LIAR test set",
+    "model": "FactTox fake-news v1 trained on ISOT",
+    "default_threshold": 0.5,
+    "best_threshold_on_liar": 0.1,
+    "best_accuracy": 0.5469061876247505,
+    "best_precision": 0.5496489468405216,
+    "best_recall": 0.9909584086799277,
+    "best_f1_score": 0.7070967741935484,
+    "note": "This threshold is tuned only for LIAR validation analysis and is not directly used in the deployed app."
+}

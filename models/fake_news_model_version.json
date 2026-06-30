@@ -1,0 +1,14 @@
+{
+    "current_deployed_fake_news_model": "v2",
+    "model_type": "TF-IDF + Logistic Regression",
+    "training_data": [
+        "ISOT Fake/Real News",
+        "LIAR train political claims",
+        "COVID-19 fake news train data"
+    ],
+    "reason_for_update": "v1 performed strongly on ISOT but weakly on external LIAR and COVID test sets. v2 was trained on more diverse data and improved external F1 scores.",
+    "liar_f1_v1": 0.5859,
+    "liar_f1_v2": 0.6621,
+    "covid_f1_v1": 0.575,
+    "covid_f1_v2": 0.8661
+}

@@ -1,0 +1,4 @@
+dataset,domain,task_type,samples,accuracy,precision,recall,f1_score,finding
+Jigsaw Toxic Comment,Online comments,Multi-label toxicity,159571,,,,0.7285,Strong v1 in-domain multi-label performance
+Davidson Hate Speech,Twitter hate/offensive language,Binary toxic vs clean,24783,0.7782,0.9632,0.7625,0.8512,"Good external performance, but misses Twitter slang/offensive tweets"
+OLID Offensive Language,Twitter offensive language,Binary offensive vs clean,13240,0.7477,0.7356,0.3761,0.4977,"Decent accuracy, but low recall on offensive tweets"

@@ -1,0 +1,42 @@
+{
+    "liar_v1_confusion_matrix": [
+        [
+            179,
+            270
+        ],
+        [
+            212,
+            341
+        ]
+    ],
+    "liar_v2_confusion_matrix": [
+        [
+            214,
+            235
+        ],
+        [
+            163,
+            390
+        ]
+    ],
+    "covid_v1_confusion_matrix": [
+        [
+            383,
+            737
+        ],
+        [
+            311,
+            709
+        ]
+    ],
+    "covid_v2_confusion_matrix": [
+        [
+            942,
+            178
+        ],
+        [
+            105,
+            915
+        ]
+    ]
+}

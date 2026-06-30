@@ -1,0 +1,27 @@
+{
+    "dataset": "LIAR test set",
+    "model": "FactTox fake-news v1 trained on ISOT",
+    "samples_after_mapping": 1002,
+    "label_mapping": {
+        "pants-fire": "fake",
+        "false": "fake",
+        "barely-true": "fake",
+        "mostly-true": "real",
+        "true": "real",
+        "half-true": "dropped"
+    },
+    "accuracy": 0.5189620758483033,
+    "precision": 0.55810147299509,
+    "recall": 0.6166365280289331,
+    "f1_score": 0.5859106529209622,
+    "confusion_matrix": [
+        [
+            179,
+            270
+        ],
+        [
+            212,
+            341
+        ]
+    ]
+}

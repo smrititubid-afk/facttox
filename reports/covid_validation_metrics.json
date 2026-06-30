@@ -1,0 +1,23 @@
+{
+    "dataset": "COVID-19 fake news test set",
+    "model": "FactTox fake-news v1 trained on ISOT",
+    "samples": 2140,
+    "label_mapping": {
+        "fake": "fake",
+        "real": "real"
+    },
+    "accuracy": 0.5102803738317757,
+    "precision": 0.4903181189488243,
+    "recall": 0.6950980392156862,
+    "f1_score": 0.5750202757502028,
+    "confusion_matrix": [
+        [
+            383,
+            737
+        ],
+        [
+            311,
+            709
+        ]
+    ]
+}
